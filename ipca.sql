@@ -222,7 +222,7 @@ INSERT INTO `plano_estudos` (`CURSOS`,`DISCIPLINA`,`ano`,`semestre`) VALUES
 
 -- Ficha do aluno1 - aprovada (curso DWM)
 INSERT INTO `ficha_aluno` (`login`, `nome_completo`, `email`, `telefone`, `morada`, `data_nascimento`, `foto`, `curso_id`, `estado`, `data_submissao`, `data_validacao`, `validado_por`) VALUES
-('aluno1', 'Simão Costa', 'a35705@alunos.ipca.pt', '966558393', 'Rua dos Fornos, Vilarinho', '2001-12-02', NULL, 1, 'aprovada', '2026-02-10 10:30:00', '2026-02-12 14:00:00', 'Funcionario1');
+('aluno1', 'Aluno Exemplo', 'aluno1@exemplo.pt', '910000000', 'Rua de Exemplo, 1, Barcelos', '2000-01-01', NULL, 1, 'aprovada', '2026-02-10 10:30:00', '2026-02-12 14:00:00', 'Funcionario1');
 
 -- Matrícula do aluno1 - aprovada no curso DWM (2.ª opção: Redes)
 INSERT INTO `pedidos_matricula` (`login_aluno`, `curso_id`, `curso_id2`, `curso_id3`, `data_pedido`, `estado`, `data_decisao`, `decisor_login`) VALUES
