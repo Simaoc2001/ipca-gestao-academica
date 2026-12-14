@@ -247,7 +247,7 @@ if (mysqli_num_rows($check) == 0) {
 
     // Ficha do aluno1 - aprovada (curso DWM)
     mysqli_query($ligacao, "INSERT INTO `ficha_aluno` (`login`, `nome_completo`, `email`, `telefone`, `morada`, `data_nascimento`, `foto`, `curso_id`, `estado`, `data_submissao`, `data_validacao`, `validado_por`) VALUES
-        ('aluno1', 'Simão Costa', 'a35705@alunos.ipca.pt', '966558393', 'Rua dos Fornos, Vilarinho', '2001-12-02', NULL, 1, 'aprovada', '2026-02-10 10:30:00', '2026-02-12 14:00:00', 'Funcionario1')
+        ('aluno1', 'Aluno Exemplo', 'aluno1@exemplo.pt', '910000000', 'Rua de Exemplo, 1, Barcelos', '2000-01-01', NULL, 1, 'aprovada', '2026-02-10 10:30:00', '2026-02-12 14:00:00', 'Funcionario1')
     ");
 
     // Matrícula do aluno1 - aprovada no curso DWM
